@@ -1,0 +1,7 @@
+1 open cmd in PROJECT 7 
+
+2 install python 3.13.14  SET (winget install Python.Python.3.13) 
+
+3 SET (python -m pip install -r requirements.txt)
+
+4 SET (python -m streamlit run application/app.py)
