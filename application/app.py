@@ -17,7 +17,7 @@ scaler = joblib.load("application/model/scaler.pkl")
 # Titre
 st.title("🏠 Prédiction des prix immobiliers")
 st.write("Application basée sur un Neural Network (MLPRegressor)")
-st.caption("Développé par : G  | Projet G7 - 2026")
+st.caption("Développé par : EL KHAMSI ABDELALI  | Projet G7 - 2026")
 st.caption("Encadré par  :  ayoub aoulalay ")
 
 st.divider()
@@ -96,5 +96,5 @@ if st.button("Prédire le prix", type="primary"):
     )
 
     st.caption("Estimation basée sur le dataset California Housing.")
-    st.caption("Développé par : G | Projet G7 - 2026")
+    st.caption("Développé par : EL KHAMSI ABDELALI | Projet G7 - 2026")
     st.caption("Encadré par  :  ayoub aoulalay")
